@@ -1,0 +1,22 @@
+{
+  "slime": [
+    { "item": "slime_gel", "chance": 80 },
+    { "item": "health_potion", "chance": 15 }
+  ],
+    "default": [
+    { "item": "health_potion", "chance": 80 },
+    { "item": "iron_axe", "chance": 15 }
+  ],
+    "slime_brute": [
+    { "item": "slime_orb", "chance": 80 },
+    { "item": "slime_wand", "chance": 15 }
+  ],
+  "skeleton": [
+    { "item": "bone", "chance": 90 },
+    { "item": "iron_sword", "chance": 10 }
+  ],
+    "Bskeleton": [
+    { "item": "upgrade_stone", "chance": 90 },
+    { "item": "flame_sword", "chance": 10 }
+  ]
+}
